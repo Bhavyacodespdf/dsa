@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Bhavyacodespdf/dsa/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Bhavyacodespdf/dsa/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Bhavyacodespdf/dsa/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0509-fibonacci-number) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Bhavyacodespdf/dsa/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bhavyacodespdf/dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -638,4 +639,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0287-find-the-duplicate-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Bhavyacodespdf/dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
