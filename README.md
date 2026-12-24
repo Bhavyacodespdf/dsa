@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Bhavyacodespdf/dsa/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Bhavyacodespdf/dsa/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/Bhavyacodespdf/dsa/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Bhavyacodespdf/dsa/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/Bhavyacodespdf/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Bhavyacodespdf/dsa/tree/master/0242-valid-anagram) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Bhavyacodespdf/dsa/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Bhavyacodespdf/dsa/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Bhavyacodespdf/dsa/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Bhavyacodespdf/dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Bhavyacodespdf/dsa/tree/master/0143-reorder-list) |
