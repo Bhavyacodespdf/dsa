@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/Bhavyacodespdf/dsa/tree/master/0686-repeated-string-match) |
 | [0692-top-k-frequent-words](https://github.com/Bhavyacodespdf/dsa/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Bhavyacodespdf/dsa/tree/master/0767-reorganize-string) |
+| [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
 | [1189-maximum-number-of-balloons](https://github.com/Bhavyacodespdf/dsa/tree/master/1189-maximum-number-of-balloons) |
 ## Queue
 |  |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Bhavyacodespdf/dsa/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0113-path-sum-ii) |
+| [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Bhavyacodespdf/dsa/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0287-find-the-duplicate-number) |
+| [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Bhavyacodespdf/dsa/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Tree
 |  |
