@@ -1,33 +1,29 @@
 class Solution {
     public List<String> generateParenthesis(int n) {
-        ArrayList<String> ans=new ArrayList<>();
-        StringBuilder sb=new StringBuilder();
-
-        int open=0;
-        int close=0;
-
-        helper(0,0,n,sb,ans);
+        List<String> ans=new ArrayList<>();
+        StringBuilder curr=new StringBuilder();
+        int open=0,close=0;
+        solve(n,open,close,ans,curr);
         return ans;
     }
 
-    public void helper(int open,int close,int n,StringBuilder sb,ArrayList<String> ans){
-
-        if(open==n && close==n){
-            ans.add(sb.toString());
+    private void solve(int n,int open,int close,List<String> ans,StringBuilder curr){
+        if((open==n && close==n)){
+            ans.add(curr.toString());
             return;
         }
+        
 
         if(open<n){
-            sb.append('(');
-            helper(open+1,close,n,sb,ans);
-            sb.deleteCharAt(sb.length() - 1); 
+            curr.append("(");
+            solve(n,open+1,close,ans,curr);
+            curr.deleteCharAt(curr.length()-1);
         }
 
-        if(close<open){
-            sb.append(')');
-            helper(open,close+1,n,sb,ans);
-            sb.deleteCharAt(sb.length() - 1); 
+        if(close<n && (open>close)){
+            curr.append(")");
+            solve(n,open,close+1,ans,curr);
+            curr.deleteCharAt(curr.length()-1);
         }
-
     }
 }
