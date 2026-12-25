@@ -1,40 +1,39 @@
 class Solution {
     public List<String> letterCombinations(String digits) {
-        ArrayList<String> ans=new  ArrayList<>();
-        StringBuilder sb=new StringBuilder();
-        if(digits.length()==0) return ans;
-        
+        List<String> ans=new ArrayList<>();
+        StringBuilder curr=new StringBuilder();
+
         String[] map = {
-            "",     
-            "",     
-            "abc",  
-            "def",  
-            "ghi",  
-            "jkl",  
-            "mno",  
-            "pqrs", 
-            "tuv", 
+            "",
+            "",
+            "abc",
+            "def",
+            "ghi",
+            "jkl",
+            "mno",
+            "pqrs",
+            "tuv",
             "wxyz"
         };
 
-
-        helper(0,digits,map,sb,ans);
+        solve(0,digits,curr,ans,map);
         return ans;
+
     }
 
-    public void helper(int i,String digits,String[] map,StringBuilder sb,ArrayList<String> ans){
+    private void solve(int i,String digits,StringBuilder curr,List<String> ans,String[] map){
         if(i==digits.length()){
-            ans.add(sb.toString());
+            ans.add(curr.toString());
             return;
         }
 
         int digit=digits.charAt(i)-'0';
         String letter=map[digit];
 
-        for(char c:letter.toCharArray()){
-            sb.append(c);
-            helper(i+1,digits,map,sb,ans);
-            sb.deleteCharAt(sb.length() - 1);
+        for(char c : letter.toCharArray()){
+            curr.append(c);
+            solve(i+1,digits,curr,ans,map);
+            curr.deleteCharAt(curr.length()-1);
         }
     }
 }
