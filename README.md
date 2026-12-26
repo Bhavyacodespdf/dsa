@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhavyacodespdf/dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Bhavyacodespdf/dsa/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Bhavyacodespdf/dsa/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Bhavyacodespdf/dsa/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/Bhavyacodespdf/dsa/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0503-next-greater-element-ii) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavyacodespdf/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Bhavyacodespdf/dsa/tree/master/0152-maximum-product-subarray) |
+| [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Bhavyacodespdf/dsa/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Bhavyacodespdf/dsa/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/Bhavyacodespdf/dsa/tree/master/0216-combination-sum-iii) |
+| [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
@@ -671,4 +674,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Bhavyacodespdf/dsa/tree/master/0912-sort-an-array) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
