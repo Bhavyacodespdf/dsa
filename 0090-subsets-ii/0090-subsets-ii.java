@@ -1,21 +1,24 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
         Arrays.sort(nums);
-        List<List<Integer>> list=new ArrayList<>();
-        List<Integer> ans=new ArrayList<>();
+        List<List<Integer>> ans=new ArrayList<>();
+        List<Integer> curr=new ArrayList<>();
 
-        helper(0,nums,list,ans);
-        return list;
+        solve(0,ans,curr,nums);
+
+        return ans;
     }
 
-    public void helper(int i,int[] nums,List<List<Integer>> list,List<Integer> ans){
-        list.add(new ArrayList<>(ans));
 
+    private void solve(int i,List<List<Integer>> ans,List<Integer> curr,int[] nums){
+        ans.add(new ArrayList<>(curr));
+        
         for(int j=i;j<nums.length;j++){
             if(j>i && nums[j]==nums[j-1]) continue;
-            ans.add(nums[j]);
-            helper(j+1,nums,list,ans);
-            ans.removeLast();
+            curr.add(nums[j]);
+            solve(j+1,ans,curr,nums);
+            curr.remove(curr.size()-1);
+            
         }
     }
 }
