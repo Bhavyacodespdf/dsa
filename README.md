@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Bhavyacodespdf/dsa/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Bhavyacodespdf/dsa/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Bhavyacodespdf/dsa/tree/master/0215-kth-largest-element-in-an-array) |
+| [0216-combination-sum-iii](https://github.com/Bhavyacodespdf/dsa/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Bhavyacodespdf/dsa/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Bhavyacodespdf/dsa/tree/master/0238-product-of-array-except-self) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Bhavyacodespdf/dsa/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0113-path-sum-ii) |
+| [0216-combination-sum-iii](https://github.com/Bhavyacodespdf/dsa/tree/master/0216-combination-sum-iii) |
 | [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
