@@ -1,27 +1,29 @@
 class Solution {
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        List<List<Integer>> list=new ArrayList<>();
-        List<Integer> ans=new ArrayList<>();
+        List<List<Integer>> ans=new ArrayList<>();
+        List<Integer> curr=new ArrayList<>();
         int sum=0;
 
-        helper(0,candidates,list,ans,sum,target);
-        return list;
+        solve(0,sum,ans,curr,candidates,target);
+
+        return ans;
     }
 
-    public void helper(int i,int[] candidates, List<List<Integer>> list,List<Integer> ans,int sum,int target){
+    private void solve(int i,int sum,List<List<Integer>> ans,List<Integer> curr,int[] candidates, int target){
         if(sum==target){
-            list.add(new ArrayList<>(ans));
+            ans.add(new ArrayList<>(curr));
             return;
         }
 
         if(sum>target) return;
 
         for(int j=i;j<candidates.length;j++){
-            ans.add(candidates[j]);
-            sum+=candidates[j];
-            helper(j,candidates,list,ans,sum,target);
-            sum-=candidates[j];
-            ans.removeLast();
+            sum=sum+candidates[j];
+            curr.add(candidates[j]);
+            solve(j,sum,ans,curr,candidates,target);
+            curr.remove(curr.size()-1);
+            sum=sum-candidates[j];
         }
+
     }
 }
