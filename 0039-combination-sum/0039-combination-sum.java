@@ -1,5 +1,6 @@
 class Solution {
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
+        Arrays.sort(candidates);
         List<List<Integer>> ans=new ArrayList<>();
         List<Integer> curr=new ArrayList<>();
         int sum=0;
@@ -18,6 +19,7 @@ class Solution {
         if(sum>target) return;
 
         for(int j=i;j<candidates.length;j++){
+            if(sum+candidates[j]>target) break;
             sum=sum+candidates[j];
             curr.add(candidates[j]);
             solve(j,sum,ans,curr,candidates,target);
