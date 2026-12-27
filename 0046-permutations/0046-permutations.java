@@ -1,23 +1,28 @@
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> list=new ArrayList<>();
-        List<Integer> ans=new ArrayList<>();
+        List<List<Integer>> ans=new ArrayList<>();
+        List<Integer> curr=new ArrayList<>();
+        boolean[] used=new boolean[nums.length];
 
-        helper(0,nums,list,ans);
-        return list;
+        solve(0,nums,ans,curr,used);
+
+        return ans;
     }
 
-    public void helper(int i,int[] nums,List<List<Integer>> list,List<Integer> ans){
-        if(ans.size()==nums.length){
-            list.add(new ArrayList<>(ans));
+    private void solve(int i,int[] nums,List<List<Integer>> ans,List<Integer> curr,boolean[] used){
+        if(curr.size()==nums.length){
+            ans.add(new ArrayList<>(curr));
             return;
         }
 
         for(int j=0;j<nums.length;j++){
-            if(ans.contains(nums[j])) continue;
-            ans.add(nums[j]);
-            helper(i,nums,list,ans);
-            ans.removeLast();
+            if(used[j]) continue;
+            used[j]=true;
+            curr.add(nums[j]);
+            solve(j+1,nums,ans,curr,used);
+            curr.remove(curr.size()-1);
+            used[j]=false;
         }
+
     }
 }
