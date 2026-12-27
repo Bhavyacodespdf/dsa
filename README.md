@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/Bhavyacodespdf/dsa/tree/master/0767-reorganize-string) |
 | [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
 | [1189-maximum-number-of-balloons](https://github.com/Bhavyacodespdf/dsa/tree/master/1189-maximum-number-of-balloons) |
+| [3894-traffic-signal-color](https://github.com/Bhavyacodespdf/dsa/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
 | ------- |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Bhavyacodespdf/dsa/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bhavyacodespdf/dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Bhavyacodespdf/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Bhavyacodespdf/dsa/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/Bhavyacodespdf/dsa/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhavyacodespdf/dsa/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/Bhavyacodespdf/dsa/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
