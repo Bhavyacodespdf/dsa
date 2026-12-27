@@ -10,7 +10,7 @@ class Solution {
         return ans;
     }
 
-    private void solve(int i,int sum, List<List<Integer>> ans,List<Integer> curr,int[] candidates, int target){
+    private void solve(int i,int sum,List<List<Integer>> ans,List<Integer> curr,int[] candidates, int target){
         if(sum==target){
             ans.add(new ArrayList<>(curr));
             return;
@@ -19,13 +19,13 @@ class Solution {
         if(sum>target) return;
 
         for(int j=i;j<candidates.length;j++){
-            if(sum+candidates[j] > target) break;
+            if(sum+candidates[j]>target) break;
             if(j>i && candidates[j]==candidates[j-1]) continue;
-            sum=sum+candidates[j];
+            sum+=candidates[j];
             curr.add(candidates[j]);
             solve(j+1,sum,ans,curr,candidates,target);
             curr.remove(curr.size()-1);
-            sum=sum-candidates[j];
+            sum-=candidates[j];
         }
     }
 }
