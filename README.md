@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Bhavyacodespdf/dsa/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Bhavyacodespdf/dsa/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Bhavyacodespdf/dsa/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/Bhavyacodespdf/dsa/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/Bhavyacodespdf/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Bhavyacodespdf/dsa/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Bhavyacodespdf/dsa/tree/master/0290-word-pattern) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Bhavyacodespdf/dsa/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavyacodespdf/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/Bhavyacodespdf/dsa/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Bhavyacodespdf/dsa/tree/master/0152-maximum-product-subarray) |
 | [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Bhavyacodespdf/dsa/tree/master/0509-fibonacci-number) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Bhavyacodespdf/dsa/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Bhavyacodespdf/dsa/tree/master/0113-path-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/Bhavyacodespdf/dsa/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Bhavyacodespdf/dsa/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/Bhavyacodespdf/dsa/tree/master/0784-letter-case-permutation) |
