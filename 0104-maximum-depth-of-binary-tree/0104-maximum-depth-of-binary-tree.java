@@ -15,15 +15,17 @@
  */
 class Solution {
     public int maxDepth(TreeNode root) {
-        return helper(root);
+        if(root==null) return 0;
+        int ans=solve(root);
+        return ans;
     }
 
-    public int helper(TreeNode root){
+    private int solve(TreeNode root){
         if(root==null) return 0;
 
-        int left=helper(root.left);
-        int right=helper(root.right);
+        int L=solve(root.left);
+        int R=solve(root.right);
 
-        return 1+Math.max(left,right);
+        return Math.max(L,R)+1;
     }
 }
