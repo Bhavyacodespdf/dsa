@@ -28,6 +28,6 @@ class Solution {
 
         best= Math.max(best,L+R);
 
-        return (L>=R) ? L+1 : R+1;
+        return Math.max(L,R)+1;
     }
 }
