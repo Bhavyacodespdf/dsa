@@ -711,4 +711,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Bhavyacodespdf/dsa/tree/master/0494-target-sum) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Bhavyacodespdf/dsa/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
