@@ -14,20 +14,21 @@
  * }
  */
 class Solution {
-    boolean ans=true;
     public boolean isBalanced(TreeNode root) {
-        helper(root);
-        return ans;
+        int ans=solve(root);
+        return (ans==-1) ? false : true;
     }
 
-    public int helper(TreeNode root){
+    private int solve(TreeNode root){
         if(root==null) return 0;
 
-        int left=helper(root.left);
-        int right=helper(root.right);
+        int L=solve(root.left);
+        int R=solve(root.right);
 
-        if(Math.abs(left-right)>1) ans=false;
+        if(L==-1||R==-1||Math.abs(L-R)>1) return -1;
 
-        return 1+Math.max(left,right);
+        return Math.max(L,R)+1;
+
+
     }
 }
