@@ -15,16 +15,17 @@
  */
 class Solution {
     public boolean isSubtree(TreeNode root, TreeNode subRoot) {
-        if(root==null ) return false;
-        return isSub(root, subRoot) || isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);     
+        if(root==null) return false;
+        if(solve(root,subRoot)) return true;
+        return isSubtree(root.left,subRoot) || isSubtree(root.right,subRoot);
     }
 
-    public boolean isSub(TreeNode a,TreeNode b){
-        if(a==null && b==null) return true;
-        if(a==null || b==null) return false;
-        if(a.val!=b.val) return false;
-        boolean r1=isSub(a.left,b.left);
-        boolean r2=isSub(a.right,b.right);
-        return (r1==true && r2==true) ? true : false;
+    private boolean solve(TreeNode root, TreeNode subRoot){
+        if(root==null && subRoot==null) return true;
+
+        if(root==null || subRoot==null) return false;
+
+        if(root.val!=subRoot.val) return false;
+        return solve(root.left,subRoot.left) && solve(root.right,subRoot.right);
     }
 }
