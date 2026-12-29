@@ -25,10 +25,9 @@ class Solution {
         int L=solve(root.left);
         int R=solve(root.right);
 
-        if(L==-1||R==-1||Math.abs(L-R)>1) return -1;
+        if(L==-1 || R==-1 || Math.abs(L-R)>1) return -1;
+
 
         return Math.max(L,R)+1;
-
-
     }
 }
