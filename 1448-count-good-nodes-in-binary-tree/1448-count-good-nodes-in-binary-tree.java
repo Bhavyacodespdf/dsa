@@ -15,9 +15,7 @@
  */
 class Solution {
     public int goodNodes(TreeNode root) {
-        int max=root.val;
-        int ans=solve(root.left,max)+ solve(root.right,max);
-        return ans+1;
+       return solve(root,root.val);
     }
 
     private int solve(TreeNode root,int max){
