@@ -6,7 +6,6 @@ class Solution {
         int sum=0;
 
         solve(0,sum,ans,curr,candidates,target);
-
         return ans;
     }
 
@@ -19,13 +18,14 @@ class Solution {
         if(sum>target) return;
 
         for(int j=i;j<candidates.length;j++){
-            if(sum+candidates[j]>target) break;
+            if(sum+candidates[j] > target) break;
             if(j>i && candidates[j]==candidates[j-1]) continue;
-            sum+=candidates[j];
+            sum=sum+candidates[j];
             curr.add(candidates[j]);
             solve(j+1,sum,ans,curr,candidates,target);
+            sum=sum-candidates[j];
             curr.remove(curr.size()-1);
-            sum-=candidates[j];
         }
+
     }
 }
