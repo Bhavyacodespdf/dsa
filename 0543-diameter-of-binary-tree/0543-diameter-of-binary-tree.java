@@ -14,9 +14,9 @@
  * }
  */
 class Solution {
-    private int best = 0; 
+    private int best=0;
     public int diameterOfBinaryTree(TreeNode root) {
-        int ans=solve(root);
+        solve(root);
         return best;
     }
 
@@ -26,7 +26,7 @@ class Solution {
         int L=solve(root.left);
         int R=solve(root.right);
 
-        best= Math.max(best,L+R);
+        best=Math.max(best,L+R);
 
         return Math.max(L,R)+1;
     }
