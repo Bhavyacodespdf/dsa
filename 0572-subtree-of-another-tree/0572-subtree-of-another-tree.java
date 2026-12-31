@@ -22,10 +22,9 @@ class Solution {
 
     private boolean solve(TreeNode root, TreeNode subRoot){
         if(root==null && subRoot==null) return true;
-
         if(root==null || subRoot==null) return false;
-
         if(root.val!=subRoot.val) return false;
+
         return solve(root.left,subRoot.left) && solve(root.right,subRoot.right);
     }
 }
