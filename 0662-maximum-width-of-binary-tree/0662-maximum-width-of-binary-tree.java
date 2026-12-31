@@ -33,7 +33,7 @@ class Solution {
             int last=0;
             for(int i=0;i<size;i++){
                 Pair p=q.poll();
-                int pos=p.index-min; //less o.
+                int pos=p.index-min; //prevent overflow
                 if(i==0) first=pos;
                 if(i==size-1) last=pos;
                 if(p.node.left!=null) q.add(new Pair(p.node.left,2*pos+1));
